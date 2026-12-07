@@ -71,7 +71,7 @@ The project follows a structured approach to answering business questions:
 The goal is to transform raw operational data into meaningful business insights that help Danny understand how Pizza Runner operates, evaluate delivery performance, identify potential inefficiencies, and uncover opportunities for business growth.
 
 
-
-
+1. How many pizzas were ordered?
+   
 
 
