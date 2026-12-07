@@ -73,5 +73,32 @@ The goal is to transform raw operational data into meaningful business insights 
 
 1. How many pizzas were ordered?
    
+![Pizza Orrder](Total%20Pizza%20Order%201.png)
+
+2. How many unique customer orders were made?
+   
+![Pizza Order](Total%20Sucessful%20orders.png)
+
+3. How many successful orders were delivered by each runner?
+
+![Pizza Order](Successful%20orders%20Delivered.png)
+
+Project Deliverables
+
+The repository contains:
+
+1. SQL scripts used to create and analyse the datasets.
+
+2. Results generated from the business analysis.
+
+### Key findings and business recommendations.
+
+Project documentation explaining the analytical process.
+
+### Conclusion
+
+This project demonstrates how SQL can transform basic transactional records into meaningful business insights.
+
+By analysing customer spending, visit frequency, and menu preferences, Danny's Diner can better understand its customers and make informed decisions to improve customer satisfaction and business performance.
 
 
